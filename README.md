@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hero.png" alt="ssd-wear-doctor" width="100%"></p>
+
 # ssd-wear-doctor
 
 Find **what** is wearing out your SSD, with numbers, and cut it. Built for developer machines
@@ -5,6 +7,8 @@ where test suites, AI coding agents, builds, browsers and VMs write hundreds of 
 
 > CrystalDiskInfo said 89% health after less than a year. The laptop was writing ~600 GB/day.
 > This repo is what we built to find out why, and what actually helped.
+
+<p align="center"><img src="assets/how-it-works.png" alt="Measure, Attribute, Fix, Prove" width="100%"></p>
 
 ## What you get
 - **An agent skill** (`skills/ssd-wear-doctor/SKILL.md`) for Claude Code and other agents that read
@@ -46,6 +50,9 @@ Or by hand: copy `skills/ssd-wear-doctor` to `~/.claude/skills/` (or your projec
 measure before suggesting anything and to report before/after numbers.
 
 ## What we found on one machine (details in [case-studies](case-studies/))
+<p align="center"><img src="assets/before-after.png" alt="MySQL writes per test run: 1,050 MB before, 167 MB after" width="60%"><br>
+<sub>MySQL writes per Laravel test run: before vs after the schema-dump fix.</sub></p>
+
 | Writer | Evidence | Status |
 |---|---|---|
 | Test runs replaying 700 migrations each time | 1,050 MB -> 167 MB and 68 s -> 7 s per run | VERIFIED fix |
