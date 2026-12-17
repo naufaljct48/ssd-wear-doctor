@@ -37,7 +37,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\ssd-report.ps1 -Minutes
 Uninstall: `install-logger.ps1 -Uninstall` (logs stay in `%USERPROFILE%\ssd-wear-log`).
 
 ## Use it as an agent skill
-Claude Code: copy `skills/ssd-wear-doctor` to `~/.claude/skills/` (or your project's
+```bash
+npx skills add naufaljct48/ssd-wear-doctor          # Claude Code, Codex, OpenCode, Cursor...
+npx skills add naufaljct48/ssd-wear-doctor -g       # for all your projects
+```
+Or by hand: copy `skills/ssd-wear-doctor` to `~/.claude/skills/` (or your project's
 `.claude/skills/`). Then ask: *"why is my SSD wearing out so fast?"*. The skill tells the agent to
 measure before suggesting anything and to report before/after numbers.
 

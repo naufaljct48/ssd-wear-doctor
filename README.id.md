@@ -30,7 +30,11 @@ Log ada di `%USERPROFILE%\ssd-wear-log`. Copot pencatat: `install-logger.ps1 -Un
 disimpan).
 
 ## Pakai sebagai skill agen AI
-Claude Code: salin folder `skills/ssd-wear-doctor` ke `~/.claude/skills/` (atau `.claude/skills/`
+```bash
+npx skills add naufaljct48/ssd-wear-doctor          # Claude Code, Codex, OpenCode, Cursor...
+npx skills add naufaljct48/ssd-wear-doctor -g       # untuk semua proyek
+```
+Atau manual: salin folder `skills/ssd-wear-doctor` ke `~/.claude/skills/` (atau `.claude/skills/`
 di proyek). Lalu tanya: *"kenapa SSD saya cepat aus?"*. Skill menyuruh agen mengukur dulu sebelum
 menyarankan apa pun, dan melaporkan angka sebelum/sesudah.
 
