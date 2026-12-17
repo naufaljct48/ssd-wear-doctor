@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/hero.png" alt="ssd-wear-doctor" width="100%"></p>
-
 # ssd-wear-doctor
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![Windows](https://img.shields.io/badge/Windows-no%20admin-0078D6.svg) ![Linux | macOS](https://img.shields.io/badge/Linux%20%7C%20macOS-one--shot%20check-555.svg) ![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-8A63D2.svg)
 
 Find **what** is wearing out your SSD, with numbers, and cut it. Built for developer machines
 where test suites, AI coding agents, builds, browsers and VMs write hundreds of GB a day.
@@ -8,7 +8,9 @@ where test suites, AI coding agents, builds, browsers and VMs write hundreds of 
 > CrystalDiskInfo said 89% health after less than a year. The laptop was writing ~600 GB/day.
 > This repo is what we built to find out why, and what actually helped.
 
-<p align="center"><img src="assets/how-it-works.png" alt="Measure, Attribute, Fix, Prove" width="100%"></p>
+**Measure → Attribute → Fix → Prove.** Real output from the laptop in the case study:
+
+<p align="center"><img src="assets/terminal.svg" alt="Real output of ssd-check.ps1 and ssd-report.ps1 on the laptop from the case study" width="100%"></p>
 
 ## What you get
 - **An agent skill** (`skills/ssd-wear-doctor/SKILL.md`) for Claude Code and other agents that read
@@ -50,9 +52,6 @@ Or by hand: copy `skills/ssd-wear-doctor` to `~/.claude/skills/` (or your projec
 measure before suggesting anything and to report before/after numbers.
 
 ## What we found on one machine (details in [case-studies](case-studies/))
-<p align="center"><img src="assets/before-after.png" alt="MySQL writes per test run: 1,050 MB before, 167 MB after" width="60%"><br>
-<sub>MySQL writes per Laravel test run: before vs after the schema-dump fix.</sub></p>
-
 | Writer | Evidence | Status |
 |---|---|---|
 | Test runs replaying 700 migrations each time | 1,050 MB -> 167 MB and 68 s -> 7 s per run | VERIFIED fix |

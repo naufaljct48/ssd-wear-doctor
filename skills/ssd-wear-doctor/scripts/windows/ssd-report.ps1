@@ -42,7 +42,12 @@ function Show-Day([string]$file) {
         $npc = (Sum-MB ($rows | Where-Object { $_.name -eq "_NTFS_${vol}_NPC" -or $_.name -eq "_NTFS_${vol}_NP" })) / 1024
         $npnc = (Sum-MB ($rows | Where-Object name -eq "_NTFS_${vol}_NPNC")) / 1024
         "  volume {0}: disk {1:N1} GB | NTFS paging {2:N1}, app cached {3:N1}, app direct {4:N1} GB" -f $vol, $dv, $pg, $npc, $npnc
-        if ($dv -gt 5 -and [math]::Max($pg + $npnc, $npc) -lt $dv * 0.5) { "    -> most of ${vol}: writes did not go through NTFS file writes: look below NTFS (VSS snapshots, volume/encryption driver, virtual disks)." }
+        $gap = $dv - [math]::Max($pg + $npnc, $npc)
+        if ($dv -gt 1 -and $gap -gt $dv * 0.5) {
+            # Pagefile writes bypass the NTFS counters; page-out is their upper bound.
+            if ($page / 1024 -ge $gap * 0.7) { "    -> most of ${vol}: writes look like pagefile (page-out {0:N1} GB): RAM pressure, see causes.md -> Memory." -f ($page / 1024) }
+            else { "    -> most of ${vol}: writes did not go through NTFS file writes: look below NTFS (VSS snapshots, volume/encryption driver, virtual disks)." }
+        }
     }
 
     $procs = @($rows | Where-Object { $_.name -notlike '_*' } | Group-Object name | ForEach-Object {

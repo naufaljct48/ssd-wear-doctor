@@ -33,6 +33,9 @@ only visible in vendor SMART fields, if at all.
   `\Process(*)\IO Write Bytes/sec` (`typeperf -qx Process` / Performance Monitor -> Show description).
 - **Sampling:** a process that lives less than one sampling interval can vanish between two
   samples. The logger counts new PIDs from zero, which catches anything that lives >= 1 interval.
+  Builds are the typical case: `cargo`/`rustc`, `go build`, compilers and linkers start one short
+  process per crate or package, so per-process rows undercount them. Measure a build as a window:
+  `ssd-check.ps1 -SampleSec <build seconds>` started just before the build; the disk total is exact.
 
 ### Reading the NTFS counters (no admin)
 `Win32_PerfRawData_Counters_NtfsBucketizedPerformance`, instances like `D: | Write: Paging, NonCached, Sync`,

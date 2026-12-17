@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/hero.png" alt="ssd-wear-doctor" width="100%"></p>
-
 # ssd-wear-doctor (Bahasa Indonesia)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![Windows](https://img.shields.io/badge/Windows-no%20admin-0078D6.svg) ![Linux | macOS](https://img.shields.io/badge/Linux%20%7C%20macOS-one--shot%20check-555.svg) ![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-8A63D2.svg)
 
 Cari tahu **apa** yang bikin SSD cepat aus, pakai angka, lalu kurangi. Dibuat untuk laptop developer
 yang dipakai tes, agen AI, build, browser, dan VM, yang bisa menulis ratusan GB per hari.
@@ -8,7 +8,9 @@ yang dipakai tes, agen AI, build, browser, dan VM, yang bisa menulis ratusan GB 
 > CrystalDiskInfo bilang health 89% padahal belum setahun. Laptopnya menulis ±600 GB per hari.
 > Repo ini alat yang kami bikin untuk mencari penyebabnya, dan apa yang benar-benar membantu.
 
-<p align="center"><img src="assets/how-it-works.png" alt="Ukur, cari pelaku, perbaiki, buktikan" width="100%"></p>
+**Ukur → cari pelaku → perbaiki → buktikan.** Output asli dari laptop di studi kasus:
+
+<p align="center"><img src="assets/terminal.svg" alt="Output asli ssd-check.ps1 dan ssd-report.ps1 di laptop studi kasus" width="100%"></p>
 
 ## Isi
 - **Skill untuk agen AI** (`skills/ssd-wear-doctor/SKILL.md`): ukur dulu, cari pelaku, perbaiki,
