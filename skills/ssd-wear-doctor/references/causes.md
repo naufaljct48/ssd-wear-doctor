@@ -51,6 +51,7 @@ A suspect that cannot reach that rate cannot be your main writer.
 | MEASURED | Unsigned game launcher (PyInstaller) | Downloads/unpacks the game on every start | 7.7 GB in the first 10 minutes, peak 4.8 GB/min | Do not keep re-launching; check its cache folder | process counter + volume counter while starting it |
 | SCENARIO | Download manager / torrent preallocation | Full-size zero-filled files | up to the file size per download | Sparse allocation if offered | volume counter vs file size |
 | SCENARIO | Screen/game recording 50 Mbps | Video | 22.5 GB/hour | Record on demand | output folder size |
+| MEASURED | AI coding agent CLI (Antigravity `agy`), one read-only task, no tests | Rewrites its own conversation/summary SQLite files on every step; the task also spawned 5 sub-conversations | 240 MB in 200 s (~72 MB/min, ~4 GB per hour of agent work) while its data folder grew only 14 MB; idle baseline ~10 MB/min | Fewer agent sessions in parallel; finish/close idle sessions. Note the agent's TOOLS (tests, builds) usually write far more than the agent itself | disk + NTFS counters for a quiet baseline, then the same window with one agent task; watch the process tree every 2 s |
 | SCENARIO | AI agent logs/transcripts | Text | a few GB/day at most | Retention settings | folder mtime/size |
 
 ## Myths (do NOT do these)
