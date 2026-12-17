@@ -5,27 +5,27 @@
 <text x="415.5" y="22" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="middle">PowerShell — no admin</text>
 <line x1="0" y1="34" x2="831" y2="34" stroke="#21262d"/>
 <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve">
-<text x="22" y="52"><tspan fill="#7ee787">$</tspan><tspan fill="#c9d1d9"> ssd-check.ps1</tspan></text>
-<text x="22" y="71" fill="#79c0ff">== Since last full boot (31.8 h ago, includes sleep/hibernate)</text>
-<text x="22" y="90" fill="#c9d1d9">   Written: 759.2 GB  = 23.9 GB/h  = ~574 GB per 24 h</text>
-<text x="22" y="109" fill="#c9d1d9">   C: 378.0 GB</text>
-<text x="22" y="128" fill="#c9d1d9">   D: 381.2 GB</text>
-<text x="22" y="147" fill="#c9d1d9">   Page-out (upper bound of pagefile writes): 59.3 GB</text>
-<text x="22" y="166" fill="#79c0ff">== Memory</text>
-<text x="22" y="185" fill="#c9d1d9">   RAM 15.7 GB, free 6.4 GB, committed 13.5 GB</text>
-<text x="22" y="204" fill="#c9d1d9">   Pagefile C:\pagefile.sys: size 16384 MB, in use 2625 MB, peak 8453 MB</text>
-<text x="22" y="223" fill="#79c0ff">== Verdict</text>
-<text x="22" y="242" fill="#f0b072">   HIGH: ~574 GB/day &gt; target 100 GB/day. Install the logger and read references/causes.md.</text>
+<text x="22" y="52"><tspan fill="#7ee787">$</tspan><tspan fill="#c9d1d9"> ssd-check.ps1</tspan></text>
+<text x="22" y="71" fill="#79c0ff">== Since last full boot (31.8 h ago, includes sleep/hibernate)</text>
+<text x="22" y="90" fill="#c9d1d9">   Written: 759.2 GB  = 23.9 GB/h  = ~574 GB per 24 h</text>
+<text x="22" y="109" fill="#c9d1d9">   C: 378.0 GB</text>
+<text x="22" y="128" fill="#c9d1d9">   D: 381.2 GB</text>
+<text x="22" y="147" fill="#c9d1d9">   Page-out (upper bound of pagefile writes): 59.3 GB</text>
+<text x="22" y="166" fill="#79c0ff">== Memory</text>
+<text x="22" y="185" fill="#c9d1d9">   RAM 15.7 GB, free 6.4 GB, committed 13.5 GB</text>
+<text x="22" y="204" fill="#c9d1d9">   Pagefile C:\pagefile.sys: size 16384 MB, in use 2625 MB, peak 8453 MB</text>
+<text x="22" y="223" fill="#79c0ff">== Verdict</text>
+<text x="22" y="242" fill="#f0b072">   HIGH: ~574 GB/day &gt; target 100 GB/day. Install the logger and read references/causes.md.</text>
 <text x="22" y="261" fill="#c9d1d9"></text>
-<text x="22" y="280"><tspan fill="#7ee787">$</tspan><tspan fill="#c9d1d9"> ssd-report.ps1 -Minutes</tspan></text>
-<text x="22" y="299" fill="#79c0ff">=== writes-20261217.csv  (2.6 h span, 0.8 h awake)</text>
-<text x="22" y="318" fill="#c9d1d9">Physical disk writes : 6.0 GB  (7.4 GB per awake hour)</text>
-<text x="22" y="337" fill="#c9d1d9">Page-out (upper bound of pagefile writes): 2.9 GB</text>
-<text x="22" y="356" fill="#c9d1d9">  volume C: disk 5.9 GB | NTFS paging 2.7, app cached 0.7, app direct 0.0 GB</text>
-<text x="22" y="375" fill="#f0b072">    -&gt; most of C: writes look like pagefile (page-out 2.9 GB): RAM pressure, see causes.md -&gt; Memory.</text>
-<text x="22" y="394" fill="#79c0ff">Per-minute timeline (minutes with &gt; 500 MB written):</text>
-<text x="22" y="413" fill="#8b949e">   Minute  DiskMB  ClaimedMB  Volumes</text>
-<text x="22" y="432" fill="#c9d1d9">   19:09      584        784  C=582 D=2</text>
-<text x="22" y="451" fill="#c9d1d9">   19:21      553         51  C=544 D=9</text>
-<text x="22" y="470" fill="#c9d1d9">   19:26      565          8  C=565</text>
+<text x="22" y="280"><tspan fill="#7ee787">$</tspan><tspan fill="#c9d1d9"> ssd-report.ps1 -Minutes</tspan></text>
+<text x="22" y="299" fill="#79c0ff">=== writes-20261217.csv  (2.6 h span, 0.8 h awake)</text>
+<text x="22" y="318" fill="#c9d1d9">Physical disk writes : 6.0 GB  (7.4 GB per awake hour)</text>
+<text x="22" y="337" fill="#c9d1d9">Page-out (upper bound of pagefile writes): 2.9 GB</text>
+<text x="22" y="356" fill="#c9d1d9">  volume C: disk 5.9 GB | NTFS paging 2.7, app cached 0.7, app direct 0.0 GB</text>
+<text x="22" y="375" fill="#f0b072">    -&gt; most of C: writes look like pagefile (page-out 2.9 GB): RAM pressure, see causes.md -&gt; Memory.</text>
+<text x="22" y="394" fill="#79c0ff">Per-minute timeline (minutes with &gt; 500 MB written):</text>
+<text x="22" y="413" fill="#8b949e">   Minute  DiskMB  ClaimedMB  Volumes</text>
+<text x="22" y="432" fill="#c9d1d9">   19:09      584        784  C=582 D=2</text>
+<text x="22" y="451" fill="#c9d1d9">   19:21      553         51  C=544 D=9</text>
+<text x="22" y="470" fill="#c9d1d9">   19:26      565          8  C=565</text>
 </g></svg>
